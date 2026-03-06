@@ -1,0 +1,16 @@
+name = "Knight2026"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Knight2026"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.28.0"
+
+[[lean_lib]]
+name = "Knight2026"

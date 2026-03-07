@@ -3,7 +3,7 @@
 A Lean 4 formalization of Kevin Knight's proof that non-trivial Collatz high cycles
 cannot consist entirely of integers.
 
-**Paper:** "On the nonexistence of Collatz cycles with specific lengths"
+**Paper:** "Collatz high cycles do not exist"
 Kevin Knight, *Discrete Mathematics* **349** (2026), 114425.
 HAL preprint: hal-04206985v3 (2023).
 
